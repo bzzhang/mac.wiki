@@ -6,3 +6,6 @@
   ## 3.2、解压 unzip ohmyzsh-master.zip
   ## 3.3、sh ohmyzsh-master/tools/install.sh，等待结束就好了
   ## 3.4、设置iTerm2为默认终端，这个请百度，图片不好贴
+4、安装homebrew
+ 4.1、官网命令总是433，手动输入curl地址，无法访问
+/usr/bin/ruby -e "$(curl -fsSL https://gitee.com/xueweihan/codes/vfrgh7z8qcjlx1ubwt6nk71/raw\?blob_name\=brew_install.sh)"
